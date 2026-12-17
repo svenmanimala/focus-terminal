@@ -28,16 +28,6 @@ Your tasks and session history are stored locally in your browser.
 
 Shortcuts are ignored while typing in a text field.
 
-## GitHub Pages
-
-To publish the timer:
-
-1. Push `index.html` to the repository's root.
-2. Open the repository's **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)`, then save.
-5. Open the Pages URL shown in the settings.
-
 ## Privacy
 
 The app has no backend and makes no network requests. Tasks and completed sessions stay in the browser's `localStorage` for this site.
